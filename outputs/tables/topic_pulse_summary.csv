@@ -1,0 +1,11 @@
+topic,posts,comments,replies,likes,informative_pct,problem_pct,suggestion_pct,question_pct,experience_pct,casual_pct,hostile_pct,topic_display
+workplace_genz,25,1711,658,18771,34.37,10.46,2.51,8.53,12.86,65.63,0.35,Public Opinion & Workplace
+tech_ai_jobs,25,485,228,2910,33.4,12.16,1.44,11.96,7.84,66.6,0.41,"Tech, AI & IT Workforce"
+traffic_policy,25,680,185,10912,33.38,11.03,1.62,9.26,11.47,66.62,0.0,Urban Traffic & Auto Policy
+esports_gaming,26,821,211,4714,33.37,16.69,3.17,7.06,6.46,66.63,0.97,Current Affairs & Digital Youth
+education_exam,27,700,239,7234,30.57,11.86,1.71,9.57,7.43,69.43,0.29,Education & Exam Reform
+crypto_finance,25,454,170,2903,25.33,5.29,0.88,8.81,10.35,74.67,0.0,"Finance, Housing & Anti-Fraud"
+cinema_viet,25,431,86,6878,25.29,8.58,1.39,12.99,2.32,74.71,0.0,"Law, Public Order & Media"
+football_vleague,26,837,409,3436,22.46,8.6,1.79,8.24,3.82,77.54,1.31,Sports & Football Governance
+food_review,26,884,326,8355,15.72,4.3,0.57,6.79,4.07,84.28,0.0,Consumer & Lifestyle Reviews
+showbiz_drama,26,452,251,7366,8.63,1.77,0.0,4.87,1.99,91.37,0.44,Entertainment & Cultural Debate

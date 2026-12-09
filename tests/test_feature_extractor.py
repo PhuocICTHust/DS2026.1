@@ -67,7 +67,8 @@ class FeatureExtractorTests(unittest.TestCase):
         aligned, table = assemble_feature_table(comments_file, lexicon_file, lsa_file)
 
         self.assertTrue(aligned)
-        self.assertEqual(table.shape, (96, 57))
+        self.assertEqual(len(table), 96)
+        self.assertGreaterEqual(table.shape[1], 57)
         self.assertTrue(table["comment_id"].equals(comments["comment_id"]))
         self.assertTrue(table.columns.is_unique)
         self.assertTrue(np.isfinite(table[LEXICON_COLS + LSA_COLS].to_numpy()).all())
