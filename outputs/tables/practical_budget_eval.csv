@@ -1,0 +1,25 @@
+Method,Budget_Pct,Reviewed_K,Info_Recall_at_K,Info_Recall_Std,Info_Precision_at_K,Actionable_PSQ_Recall_at_K,Lift_vs_Expected_Random,False_Flag_Noise_Rate
+Random Baseline (200-Seed Mean),10,36,0.1004,0.0242,0.2928,0.1017,1.0,0.7072
+Random Baseline (200-Seed Mean),15,54,0.1497,0.0279,0.2911,0.1508,1.0,0.7089
+Random Baseline (200-Seed Mean),20,72,0.2005,0.0301,0.2924,0.2016,1.0,0.7076
+Random Baseline (200-Seed Mean),30,108,0.2996,0.036,0.2913,0.2985,1.0,0.7087
+Most-Liked First (Sort by Likes),10,36,0.1143,0.0,0.3333,0.1053,1.14,0.6667
+Most-Liked First (Sort by Likes),15,54,0.1714,0.0,0.3333,0.1579,1.14,0.6667
+Most-Liked First (Sort by Likes),20,72,0.2095,0.0,0.3056,0.2105,1.05,0.6944
+Most-Liked First (Sort by Likes),30,108,0.3143,0.0,0.3056,0.3158,1.05,0.6944
+Pure TF-IDF LogReg (No Lexicons),10,36,0.2286,0.0,0.6667,0.2632,2.29,0.3333
+Pure TF-IDF LogReg (No Lexicons),15,54,0.3524,0.0,0.6852,0.3947,2.35,0.3148
+Pure TF-IDF LogReg (No Lexicons),20,72,0.4381,0.0,0.6389,0.4605,2.19,0.3611
+Pure TF-IDF LogReg (No Lexicons),30,108,0.5714,0.0,0.5556,0.6184,1.9,0.4444
+VietPulse (Logistic Regression),10,36,0.2857,0.0,0.8333,0.3684,2.86,0.1667
+VietPulse (Logistic Regression),15,54,0.4095,0.0,0.7963,0.5263,2.73,0.2037
+VietPulse (Logistic Regression),20,72,0.5143,0.0,0.75,0.5921,2.57,0.25
+VietPulse (Logistic Regression),30,108,0.7143,0.0,0.6944,0.75,2.38,0.3056
+VietPulse (Random Forest),10,36,0.3048,0.0,0.8889,0.3947,3.05,0.1111
+VietPulse (Random Forest),15,54,0.419,0.0,0.8148,0.5395,2.79,0.1852
+VietPulse (Random Forest),20,72,0.5333,0.0,0.7778,0.6184,2.67,0.2222
+VietPulse (Random Forest),30,108,0.6857,0.0,0.6667,0.7368,2.29,0.3333
+VietPulse (Gradient Boosting),10,36,0.3048,0.0,0.8889,0.4079,3.05,0.1111
+VietPulse (Gradient Boosting),15,54,0.419,0.0,0.8148,0.5263,2.79,0.1852
+VietPulse (Gradient Boosting),20,72,0.5429,0.0,0.7917,0.6184,2.71,0.2083
+VietPulse (Gradient Boosting),30,108,0.6857,0.0,0.6667,0.75,2.29,0.3333
